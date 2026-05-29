@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<mime-info xmlns='http://www.freedesktop.org/standards/shared-mime-info'>
+  <mime-type type="text/x-acsm">
+    <comment>Adobe Digital Editions URL Link</comment>
+    <glob pattern="*.acsm"/>
+  </mime-type>
+</mime-info>
